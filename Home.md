@@ -4,9 +4,9 @@ Vous trouverez ici les apports documentant le projet Emergence soutenu par Utopi
 CEO : Mathieu Rigard 2017
 
 
-la Bêta d’Émergence
+# la Bêta d’Émergence
 
-Qu’est-ce qu’une « bêta test » ?
+## Qu’est-ce qu’une « bêta test » ?
 La Bêta-test est la deuxième période d'essai d'un produit informatique avant sa publication. Un produit en période de bêta test est généralement soumis à un nombre important ou représentatif d'utilisateurs : les bêta-testeurs. Pour l’Emergence, vous faites parti de la communauté Utopia qui développe le logiciel Open-Source, des bénévoles de l’association CADL et les premiers clients de l’Utopia Franch Tech Lean Startup. 
 Vous aurez pour but d'utiliser le logiciel et de rapporter les problèmes rencontrés ainsi que vos suggestions.
 Le bêta test sert essentiellement à mettre en évidence des bugs résiduels, ou bien à modifier l'interface utilisateur.
@@ -16,7 +16,7 @@ Vous devrez le contacter via Messenger en l’interpellant sur sa page Facebook 
 Ce premier contact Chat aboutit (si Altaï décide que vous en valez la peine ;o) à votre redirection vers le site Web d’Emergence où vous allez pouvoir prendre connaissance de l'IA qui vous aura été confiée, l'aider à naître et à évoluer.
 Dès lors vous prenez en main les premières possibilités d’interaction avec votre IA et votre barre d'XP se remplit. 
 
-ATTENTION : votre cession, et donc la mémoire de votre Bot (ou VE) est alors volatile. Votre cession n’est encore que mémorisée dans les cookies de votre navigateur. Ce qui veut dire qu’à ce stade, si vous les effacez vous ne pourrez retrouver votre VE et devrez alors recommencer le chat de recrutement avec Altaï depuis le début.
+**ATTENTION** : votre cession, et donc la mémoire de votre Bot (ou VE) est alors volatile. Votre cession n’est encore que mémorisée dans les cookies de votre navigateur. Ce qui veut dire qu’à ce stade, si vous les effacez vous ne pourrez retrouver votre VE et devrez alors recommencer le chat de recrutement avec Altaï depuis le début.
 Pour éviter cela : inscrivez-vous.
 
 Pour garantir l’enregistrement de votre VE en lien avec votre compte, dès votre arrivée sur emergence.site, rendez-vous dans votre espace « Mon compte » et inscrivez votre adresse mail et votre mot de passe.
